@@ -1,0 +1,785 @@
+[2026-11-25 19:23:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:23:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:25:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:28:53] [INFO ] [AuthServiceImpl] User logged in: tester@gmail.com
+[2026-11-25 19:28:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:28:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:28:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:28:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:28:56] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:28:56] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [set_exercise_user_viewed]: {"code":"PGRST202","details":"Searched for the function public.set_exercise_user_viewed with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.set_user_exercise_viewed","message":"Could not find the function public.set_exercise_user_viewed(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [set_exercise_user_viewed]: {"code":"PGRST202","details":"Searched for the function public.set_exercise_user_viewed with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.set_user_exercise_viewed","message":"Could not find the function public.set_exercise_user_viewed(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:28:56] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:28:56] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:28:57] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:28:58] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:01] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:06] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:11] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:17] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:27] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:33] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:39] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:45] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:52] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:29:57] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:30:04] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:30:09] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:30:16] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:30:23] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:30:30] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:30:36] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:30:42] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:30:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:30:55] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:31:02] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:31:11] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:31:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:31:26] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:31:34] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:31:44] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:31:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:32:03] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:32:12] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:32:17] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:32:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:32:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:32:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:32:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:32:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:32:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:32:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [set_exercise_user_viewed]: {"code":"PGRST202","details":"Searched for the function public.set_exercise_user_viewed with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.set_user_exercise_viewed","message":"Could not find the function public.set_exercise_user_viewed(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [set_exercise_user_viewed]: {"code":"PGRST202","details":"Searched for the function public.set_exercise_user_viewed with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.set_user_exercise_viewed","message":"Could not find the function public.set_exercise_user_viewed(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:32:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:32:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:32:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:32:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:32:27] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:32:27] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:32:28] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:32:38] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:32:38] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:32:39] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:32:39] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:32:39] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:34:50] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:34:50] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:34:51] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:34:53] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:34:57] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:02] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:08] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:14] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:16] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:16] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:27] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:27] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:31] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:31] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:35] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:35] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:39] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:39] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:48] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:48] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:52] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:55] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:55] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:35:55] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:35:55] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:35:56] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:58] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:35:58] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:58] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:59] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:35:59] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:00] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:03] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:04] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:04] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:11] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:11] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:12] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:14] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:14] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:15] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:16] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:16] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:17] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:20] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:23] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:23] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:25] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:25] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:26] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:27] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:27] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:28] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:30] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:32] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:32] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:33] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:33] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:34] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:34] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:35] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:35] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:36] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:37] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:38] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:40] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:41] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:41] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:45] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:45] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:50] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:53] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:36:53] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:57] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:36:57] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:36:57] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:36:57] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:36:59] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:00] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:00] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:02] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:02] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:06] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:37:06] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:06] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:06] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:37:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:37:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:37:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:10] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:11] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:37:11] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:37:11] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:13] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:37:13] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:13] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:37:16] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:17] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:17] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:37:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:37:19] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:37:19] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:37:19] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:28] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:37:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:37:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:37:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:37:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:37:34] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:40] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:46] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:52] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:37:58] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:04] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:10] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:16] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:28] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:34] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:40] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:40] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:38:40] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:38:44] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:44] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:38:44] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:38:44] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:38:44] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:47] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:50] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:38:56] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:39:00] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:39:00] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 400 Bad Request: "{"code":"42703","details":null,"hint":null,"message":"column games.status does not exist"}"
+[2026-11-25 19:40:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:40:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+  Caused by: java.lang.RuntimeException: Supabase SELECT failed: 404 Not Found: "{"code":"PGRST205","details":null,"hint":"Perhaps you meant the table 'public.user_exercise'","message":"Could not find the table 'public.user_exercises' in the schema cache"}"
+[2026-11-25 19:40:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_unlocked_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_unlocked_exercises with parameter param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_unlocked_exercises(param_user_id) in the schema cache"}
+[2026-11-25 19:40:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_subscribed_maps]: {"code":"PGRST202","details":"Searched for the function public.get_subscribed_maps with parameter p_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_subscribed_maps","message":"Could not find the function public.get_subscribed_maps(p_user_id) in the schema cache"}
+[2026-11-25 19:40:50] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:40:50] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [set_exercise_user_viewed]: {"code":"PGRST202","details":"Searched for the function public.set_exercise_user_viewed with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.set_user_exercise_viewed","message":"Could not find the function public.set_exercise_user_viewed(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [set_exercise_user_viewed]: {"code":"PGRST202","details":"Searched for the function public.set_exercise_user_viewed with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.set_user_exercise_viewed","message":"Could not find the function public.set_exercise_user_viewed(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:40:50] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:40:51] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:40:51] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:40:51] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:40:56] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:41:02] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:41:08] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:41:15] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:41:20] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:41:25] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:41:31] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:41:37] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:41:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:41:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:41:55] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:42:01] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:42:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:42:13] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:42:19] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:42:26] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:42:31] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:42:38] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:42:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:42:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:42:55] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:43:01] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:43:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:43:14] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:43:20] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:43:26] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:43:32] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:43:39] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:43:46] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:43:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:04] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:13] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:19] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_user_code]: {"code":"PGRST202","details":"Searched for the function public.get_user_code with parameters param_exercise_slug, param_user_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_user_code(param_exercise_slug, param_language_id, param_user_id)","message":"Could not find the function public.get_user_code(param_exercise_slug, param_user_id) in the schema cache"}
+[2026-11-25 19:44:29] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:31] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:33] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:38] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:41] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:44] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_map_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_map_exercises with parameter param_map_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_map_exercises(param_map_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_map_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_map_exercises with parameter param_map_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_map_exercises(param_map_id) in the schema cache"}
+[2026-11-25 19:44:44] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_map_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_map_exercises with parameter param_map_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_map_exercises(param_map_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_map_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_map_exercises with parameter param_map_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_map_exercises(param_map_id) in the schema cache"}
+[2026-11-25 19:44:45] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:47] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_map_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_map_exercises with parameter param_map_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_map_exercises(param_map_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_map_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_map_exercises with parameter param_map_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_map_exercises(param_map_id) in the schema cache"}
+[2026-11-25 19:44:47] [ERROR] [GlobalExceptionHandler] Unhandled exception: Supabase RPC error [get_map_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_map_exercises with parameter param_map_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_map_exercises(param_map_id) in the schema cache"}
+  Caused by: java.lang.RuntimeException: Supabase RPC error [get_map_exercises]: {"code":"PGRST202","details":"Searched for the function public.get_map_exercises with parameter param_map_id or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.","hint":"Perhaps you meant to call the function public.get_admin_exercises","message":"Could not find the function public.get_map_exercises(param_map_id) in the schema cache"}
+[2026-11-25 19:44:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:44:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:45:01] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:45:06] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:45:12] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:45:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:45:24] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:45:30] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:45:36] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:45:42] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:45:48] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:45:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:46:00] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:46:06] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:46:12] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:46:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:46:24] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:46:30] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:46:36] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:46:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:46:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:46:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:47:00] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:47:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:47:13] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:47:19] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:47:25] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:47:31] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:47:37] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:47:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:47:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:47:55] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:48:01] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:48:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:48:14] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:48:19] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:48:25] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:48:31] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:48:37] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:48:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:48:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:48:55] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:49:01] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:49:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:49:13] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:49:19] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:49:25] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:49:32] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:49:38] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:49:44] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:49:52] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:50:01] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:50:10] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:50:19] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:50:24] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:50:30] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:50:36] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:50:42] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:50:48] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:50:54] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:51:00] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:51:06] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:51:12] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:51:18] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:51:24] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:51:31] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:51:37] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:51:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:51:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:51:56] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:52:04] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:52:12] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:52:23] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:52:28] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:52:35] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:52:41] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:52:46] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:52:52] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:52:58] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:53:04] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:53:10] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:53:16] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:53:23] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:53:28] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:53:35] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:53:41] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:53:47] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:53:53] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:54:00] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:54:10] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:54:20] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:54:27] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:54:33] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:54:39] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:54:46] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:54:52] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:54:58] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:55:04] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:55:10] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:55:16] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:55:22] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:55:28] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:55:35] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:55:40] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:55:46] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:55:53] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:55:59] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:56:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:56:16] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:56:25] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:56:34] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:56:42] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:56:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:56:56] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:57:05] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:57:15] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:57:25] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:57:33] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:57:40] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:57:49] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:57:58] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:58:07] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:58:17] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:58:24] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:58:32] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:58:38] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
+[2026-11-25 19:58:43] [ERROR] [GlobalExceptionHandler] Unhandled exception: No static resource socket.io.
+  Caused by: org.springframework.web.servlet.resource.NoResourceFoundException: No static resource socket.io.
